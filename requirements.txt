@@ -1,0 +1,2 @@
+# Full research environment. For the core package use: python -m pip install .
+.[plot,train]

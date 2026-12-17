@@ -1,0 +1,30 @@
+# Python and local development
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+*.egg-info/
+build/
+dist/
+.coverage*
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Generated runs and local research material
+logs/
+*.log
+saved_models/
+temp/
+*.pth
+!src/skyeye/learning/patchtst_workload_distribution_cw64_tw1_patch16_stride8_fd8_epochs20_model1.pth
+/论文草稿.md

@@ -1,0 +1,14 @@
+* text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
+/LICENSE text eol=lf
+src/skyeye/learning/PatchTST_self_supervised/LICENSE -text
+NOTICE text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.csv -text whitespace=cr-at-eol
+*.png binary
+*.pth binary
